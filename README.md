@@ -26,7 +26,7 @@ I am a Computer Science master's student and Research Assistant at the American 
 | [Kubernetes Pod Forwarding Latency](https://github.com/AmzBG/Kubernetes_pod_forwarding_latency) | A reproducible experiment measuring how packet latency changes across a Kubernetes forwarding chain.<br><sub>Kubernetes · Calico · Python · Scapy · tcpdump</sub> |
 | [DeployFolio](https://main.d2hucdttb403k5.amplifyapp.com) | A developer portfolio and recruitment platform with GitHub imports, AI-assisted content, semantic search, and role-based workflows.<br><sub>Next.js · NestJS · Prisma · PostgreSQL · AWS</sub> |
 | [ChatGPT SecureCopy](https://github.com/AmzBG/ChatGPT-SecureCopy) | A browser extension that applies configurable redaction mappings when pasting into ChatGPT without changing the clipboard.<br><sub>JavaScript · Chrome Extensions API</sub> |
-| [RecipeVault Backend](https://github.com/AmzBG/RecipeVault_backend) | A REST API for users, recipes, ingredients, authentication, validation, and consistent error handling.<br><sub>Node.js · Express · MongoDB · JWT</sub> |
+| [Eventure - Virtual Event Hosting Platform](https://github.com/maysam-mtr/event-hosting-platform) | A real-time multiplayer event platform with 2D virtual spaces, live networking, video conferencing, and administrative tooling, built by a three-person team I led.<br><sub>TypeScript · Node.js · Express · React · Phaser · Socket.IO · Docker</sub> |
 
 ## Toolbox
 
