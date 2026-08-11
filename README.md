@@ -40,4 +40,4 @@ Engineering      Git · CI/CD · OpenAPI · Prometheus · Grafana
 
 ## Current focus
 
-I am currently deepening my work in cloud-native networking, performance experimentation, and production backend engineering. I am especially interested in problems where systems design, infrastructure, and measurable performance meet.
+I am currently deepening my work in cloud-native networking, performance experimentation, and production backend engineering. I am also beginning to integrate an agentic AI system with Kubernetes through a Model Context Protocol (MCP) server, focusing on controlled and auditable cluster interaction. I am especially interested in problems where systems design, infrastructure, intelligent automation, and measurable performance meet.
