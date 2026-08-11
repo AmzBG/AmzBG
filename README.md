@@ -12,7 +12,7 @@
 
 ## About
 
-I am a Computer Science master's student and Research Assistant at the American University of Beirut. My work sits at the intersection of software engineering, distributed systems, and networking—from full-stack product development to reproducible Kubernetes and 5G/6G experiments.
+I am a Computer Science master's student and Research Assistant at the American University of Beirut. My work sits at the intersection of software engineering, distributed systems, and networking - from full-stack product development to reproducible Kubernetes and 5G/6G experiments.
 
 - Researching the evolution of the 5G Core toward 6G
 - Building backend services and cloud infrastructure with TypeScript, Java, AWS, Terraform, and Kubernetes
