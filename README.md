@@ -22,7 +22,7 @@
     </td>
     <td width="33%" valign="top">
       <strong>⚙️ Engineering</strong><br />
-      Building production-oriented backend systems, cloud infrastructure, and reproducible performance experiments.
+      Building production-oriented backend systems, cloud infrastructure, and reproducible performance experiments with clear, measurable outcomes.
     </td>
     <td width="33%" valign="top">
       <strong>🏆 Problem solving</strong><br />
@@ -43,29 +43,29 @@ Alongside research and engineering, I support programming and cloud-infrastructu
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AmzBG/Kubernetes_pod_forwarding_latency">Kubernetes Pod Forwarding Latency</a></h3>
-      A reproducible experiment measuring packet-latency changes across a Kubernetes forwarding chain.
+      <sub><strong>Stack:</strong> Kubernetes, Calico, Python, Scapy, tcpdump</sub>
       <br /><br />
-      <sub><strong>Focus:</strong> Kubernetes, Calico, Python, Scapy, tcpdump</sub>
+      A reproducible experiment measuring packet-latency changes across a Kubernetes forwarding chain.
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/maysam-mtr/event-hosting-platform">Eventure</a></h3>
-      A real-time virtual event platform with multiplayer spaces, live networking, video conferencing, and administrative tooling, built by a three-person team I led.
+      <sub><strong>Stack:</strong> TypeScript, React, Node.js, Phaser, Socket.IO, Jitsi, Docker</sub>
       <br /><br />
-      <sub><strong>Focus:</strong> TypeScript, React, Node.js, Phaser, Socket.IO, Jitsi, Docker</sub>
+      A real-time virtual event platform with multiplayer spaces, live networking, video conferencing, and administrative tooling, built by a three-person team I led.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AmzBG/Deployfolio">Deployfolio</a></h3>
-      A portfolio and recruitment platform with GitHub imports, AI-assisted content, semantic project discovery, and role-aware workflows.
+      <sub><strong>Stack:</strong> Next.js, NestJS, Prisma, PostgreSQL, pgvector, AWS</sub>
       <br /><br />
-      <sub><strong>Focus:</strong> Next.js, NestJS, Prisma, PostgreSQL, pgvector, AWS</sub>
+      A portfolio and recruitment platform with GitHub imports, AI-assisted content, semantic project discovery, and role-aware workflows.
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AmzBG/ChatGPT-SecureCopy">ChatGPT SecureCopy</a></h3>
-      A browser extension that applies configurable redaction mappings before sensitive clipboard text reaches ChatGPT's prompt field.
+      <sub><strong>Stack:</strong> JavaScript, Chrome Extensions API, privacy-aware UX</sub>
       <br /><br />
-      <sub><strong>Focus:</strong> JavaScript, Chrome Extensions API, privacy-aware UX</sub>
+      A browser extension that applies configurable redaction mappings before sensitive clipboard text reaches ChatGPT's prompt field.
     </td>
   </tr>
 </table>
